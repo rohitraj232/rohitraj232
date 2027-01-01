@@ -24,21 +24,10 @@
 ![Dgraph](https://img.shields.io/badge/dgraph-%23E50695.svg?style=for-the-badge&logo=dgraph&logoColor=white) ![Elixir](https://img.shields.io/badge/elixir-%234B275F.svg?style=for-the-badge&logo=elixir&logoColor=white) ![Elm](https://img.shields.io/badge/Elm-60B5CC?style=for-the-badge&logo=elm&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Julia](https://img.shields.io/badge/-Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 
 
-## Most used languages
+## 📊 GitHub Statistics
 
-<div align="center">
+\<div align="center">   \<table>     \<tr>       \<td width="50%" align="center" valign="top">         \<h3>Most Used Languages\</h3>         \<img src="[https://github-stats-extended.vercel.app/api/top-langs?username=rohitraj232&layout=compact&langs_count=8&hide_border=true&bg_color=0b0b14&title_color=a78bfa&text_color=f5f3ff&icon_color=22d3ee&border_color=34344a](https://github-stats-extended.vercel.app/api/top-langs?username=rohitraj232\&layout=compact\&langs_count=8\&hide_border=true\&bg_color=0b0b14\&title_color=a78bfa\&text_color=f5f3ff\&icon_color=22d3ee\&border_color=34344a)" alt="Top Languages" width="100%" />       \</td>       \<td width="50%" align="center" valign="top">         \<h3>Contribution Streak\</h3>         \<img src="[https://streak-stats.demolab.com?user=rohitraj232&hide_border=true&theme=github-dark-blue&locale=en&mode=daily&date_format=j+M%5B+Y%5D&border_radius=8&hide_total_contributions=false&background=0b0b14&ring=a78bfa&fire=22d3ee&currStreakLabel=a78bfa&sideLabels=f5f3ff&currStreakNum=f5f3ff&sideNums=f5f3ff&dates=a1a1aa](https://streak-stats.demolab.com?user=rohitraj232\&hide_border=true\&theme=github-dark-blue\&locale=en\&mode=daily\&date_format=j+M%5B+Y%5D\&border_radius=8\&hide_total_contributions=false\&background=0b0b14\&ring=a78bfa\&fire=22d3ee\&currStreakLabel=a78bfa\&sideLabels=f5f3ff\&currStreakNum=f5f3ff\&sideNums=f5f3ff\&dates=a1a1aa)" alt="Contribution Streak" width="100%" />       \</td>     \</tr>   \</table> \</div>
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs?username=rohitraj232&layout=compact&langs_count=8&hide_border=true&bg_color=0b0b14&title_color=a78bfa&text_color=f5f3ff&icon_color=22d3ee&border_color=34344a" alt="rohitraj232 top languages" />
-
-</div>
-
-## Contribution streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=rohitraj232&hide_border=true&theme=github-dark-blue&locale=en&mode=daily&date_format=j+M%5B+Y%5D&border_radius=8&hide_total_contributions=false&exclude_days_labels=false&background=0b0b14&ring=a78bfa&fire=22d3ee&currStreakLabel=a78bfa&sideLabels=f5f3ff&currStreakNum=f5f3ff&sideNums=f5f3ff&dates=a1a1aa" alt="rohitraj232 contribution streak" />
-
-</div>
 
 ## Let’s connect
 
