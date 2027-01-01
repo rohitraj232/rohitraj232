@@ -26,7 +26,20 @@
 
 ## 📊 GitHub Statistics
 
-\<div align="center">   \<table>     \<tr>       \<td width="50%" align="center" valign="top">         \<h3>Most Used Languages\</h3>         \<img src="[https://github-stats-extended.vercel.app/api/top-langs?username=rohitraj232&layout=compact&langs_count=8&hide_border=true&bg_color=0b0b14&title_color=a78bfa&text_color=f5f3ff&icon_color=22d3ee&border_color=34344a](https://github-stats-extended.vercel.app/api/top-langs?username=rohitraj232\&layout=compact\&langs_count=8\&hide_border=true\&bg_color=0b0b14\&title_color=a78bfa\&text_color=f5f3ff\&icon_color=22d3ee\&border_color=34344a)" alt="Top Languages" width="100%" />       \</td>       \<td width="50%" align="center" valign="top">         \<h3>Contribution Streak\</h3>         \<img src="[https://streak-stats.demolab.com?user=rohitraj232&hide_border=true&theme=github-dark-blue&locale=en&mode=daily&date_format=j+M%5B+Y%5D&border_radius=8&hide_total_contributions=false&background=0b0b14&ring=a78bfa&fire=22d3ee&currStreakLabel=a78bfa&sideLabels=f5f3ff&currStreakNum=f5f3ff&sideNums=f5f3ff&dates=a1a1aa](https://streak-stats.demolab.com?user=rohitraj232\&hide_border=true\&theme=github-dark-blue\&locale=en\&mode=daily\&date_format=j+M%5B+Y%5D\&border_radius=8\&hide_total_contributions=false\&background=0b0b14\&ring=a78bfa\&fire=22d3ee\&currStreakLabel=a78bfa\&sideLabels=f5f3ff\&currStreakNum=f5f3ff\&sideNums=f5f3ff\&dates=a1a1aa)" alt="Contribution Streak" width="100%" />       \</td>     \</tr>   \</table> \</div>
+<div align="center">
+<table border="0">
+<tr>
+<td align="center" width="50%">
+<strong>Most Used Languages</strong><br/><br/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=rohitraj232&layout=compact&langs_count=8&hide_border=true&bg_color=0b0b14&title_color=a78bfa&text_color=f5f3ff&icon_color=22d3ee&border_color=34344a" width="350" alt="Most Used Languages"/>
+</td>
+<td align="center" width="50%">
+<strong>Contribution Streak</strong><br/><br/>
+<img src="https://streak-stats.demolab.com?user=rohitraj232&hide_border=true&theme=github-dark-blue&locale=en&mode=daily&date_format=j+M%5B+Y%5D&border_radius=8&background=0b0b14&ring=a78bfa&fire=22d3ee&currStreakLabel=a78bfa&sideLabels=f5f3ff&currStreakNum=f5f3ff&sideNums=f5f3ff&dates=a1a1aa" width="350" alt="Contribution Streak"/>
+</td>
+</tr>
+</table>
+</div>
 
 
 ## Let’s connect
