@@ -1,15 +1,18 @@
 ![github-header-image (3)](https://github.com/rohitraj232/rohitraj232/assets/57895889/b20d6358-14c9-4955-823f-7f3fd31fdd30)
 
 <div align="left">
+  <img src="https://komarev.com/ghpvc/?username=rohitraj232&style=flat&label=Profile%20views&color=a78bfa" alt="Profile views" />
+  <img src="https://img.shields.io/github/stars/rohitraj232?affiliations=OWNER&style=flat&logo=github&label=Stars&color=22d3ee" alt="GitHub stars" />
   <a href="https://github.com/rohitraj232?tab=followers">
     <img src="https://img.shields.io/github/followers/rohitraj232?style=flat&logo=github&label=Followers&color=a78bfa" alt="GitHub followers" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=rohitraj232&style=flat&label=Profile%20views&color=a78bfa" alt="Profile views" />
-  <img src="https://img.shields.io/github/stars/rohitraj232?affiliations=OWNER&style=flat&logo=github&label=Stars&color=22d3ee" alt="GitHub stars" />
 </div>
 
-<h2 align="left">Hi there, I'm Rohit Raj 👋</h2>
-<h3 align="left">Frontend Developer | React.js | Next.js | JavaScript | TypeScript</h3>  
+<p align="left">
+  <span style="font-size: 28px; font-weight: bold;">Hi there, I'm Rohit Raj 👋</span>
+  <br/>
+  <strong>Frontend Developer | React.js | Next.js | JavaScript | TypeScript</strong>
+</p> 
 
 - 💼 Working on scalable multi-tenant SaaS admin platforms and high-performance web applications.
 - 🌱 Exploring advanced Next.js, frontend system design, and full-stack development.
