@@ -1,32 +1,140 @@
 ![github-header-image (3)](https://github.com/rohitraj232/rohitraj232/assets/57895889/b20d6358-14c9-4955-823f-7f3fd31fdd30)
 
-<!-- <h1 align="center">Hi Everyone 👋, I'm Rohit Raj</h1> -->
-<h3 align="center">A Passionate Frontend Developer From India</h3>
-<img align="right" alt="coding" width="400" src="https://github.com/rohitraj232/rohitraj232/assets/57895889/b734c512-08ca-4e82-9165-fc29d909bd23">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rohitraj232&label=Profile%20views&color=0e75b6&style=flat" alt="rohitraj232" /> </p>
+# Hi there, I'm Rohit Raj 👋
 
-- 🌱 I’m currently working on **React Js & Next Js**
+### Frontend Developer | React.js | Next.js | TypeScript
 
-<!-- 👨‍💻 All of my projects are available at [https://github.com/rohitraj232](https://github.com/rohitraj232) -->
+I’m a Frontend Developer with **2.5+ years of experience** building scalable, responsive, and high-performance web applications. I specialize in developing modern frontend architectures, multi-tenant SaaS platforms, admin dashboards, and reusable UI components.
 
-- 💬 Ask me about **Frontend Development**
+Currently working at **AppSquadz**, contributing to frontend development, feature implementation, API integration, and performance optimization.
 
-- 📫 How to reach me **rohitsp927@gmail.com**
-
-
-## 🌐 Connect with me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohitraj27/)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/RohitRaj1356665)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rohitsp927@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=white)](https://leetcode.com/u/rohitsp927/)
-
-
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Semantic UI React](https://img.shields.io/badge/Semantic%20UI%20React-%2335BDB2.svg?style=for-the-badge&logo=SemanticUIReact&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Green Sock](https://img.shields.io/badge/green%20sock-88CE02?style=for-the-badge&logo=greensock&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rohitraj232&theme=default&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+- 🔭 Working on scalable SaaS applications and LMS platforms.
+- 🌱 Exploring advanced Next.js, frontend system design, and full-stack development.
+- 💡 Interested in performance optimization, clean architecture, and reusable components.
+- 🎯 Focused on building impactful products and continuously improving my engineering skills.
+- 💬 Ask me about React.js, Next.js, JavaScript, TypeScript, and frontend development.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=rohitraj232&icon=0&color=0)](https://visitcount.itsvg.in)
+
+## 🛠️ Tech Stack
+
+**Frontend Development**
+
+
+
+
+
+\
+
+
+**State Management & Data Fetching**
+
+
+\
+
+
+**UI & Styling**
+
+
+\
+
+
+**Database & Backend Services**
+
+
+
+\
+
+
+**Tools & Testing**
+
+
+
+
+
+\
+
+
+---
+
+## 💼 What I Work On
+
+- Building scalable and maintainable React.js and Next.js applications.
+- Developing multi-tenant SaaS admin panels and dashboards.
+- Creating reusable, responsive, and accessible UI components.
+- Integrating REST APIs and managing application state.
+- Implementing SSR and SSG for SEO and performance improvements.
+- Optimizing frontend performance using lazy loading, code splitting, memoization, and virtualization.
+- Writing maintainable code and testing frontend functionality.
+
+---
+
+## 🚀 Featured Projects
+
+| Project               | Description                                                                                        | Technologies                              |
+| --------------------- | -------------------------------------------------------------------------------------------------- | ----------------------------------------- |
+| **Coaching Platform** | Coaching management platform with student dashboard, authentication, courses, and study materials. | Next.js, Supabase, Tailwind CSS           |
+| **QuickBuy**          | E-commerce application with product management and shopping functionality.                         | React, Redux Toolkit, Firebase, Bootstrap |
+| **Portfolio Website** | Personal portfolio showcasing my frontend development skills and projects.                         | React, JavaScript, CSS                    |
+
+🌐 **Portfolio:** [rohitrajweb.netlify.app](https://rohitrajweb.netlify.app/)
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=rohitraj232&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=rohitraj232\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="165" alt="GitHub Stats" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rohitraj232&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=rohitraj232\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Top Languages" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=rohitraj232&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=rohitraj232\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
+\</p>
+
+---
+
+## 🐍 Contribution Activity
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/rohitraj232/rohitraj232/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/rohitraj232/rohitraj232/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" />
+\</p>
+
+---
+
+## 🏆 Achievements
+
+- 🥈 Silver Medalist – Branch-level second rank during B.Tech.
+- 💻 Solved 500+ coding problems across programming platforms.
+- 📜 HackerRank Certified – Frontend Developer (React).
+- 🚀 2.5+ years of professional frontend development experience.
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="left">
+&#x20; \<a href="[https://rohitrajweb.netlify.app/](https://rohitrajweb.netlify.app/)" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=firefox\&logoColor=white)" alt="Portfolio" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/rohitraj27/](https://www.linkedin.com/in/rohitraj27/)" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/rohitraj232](https://github.com/rohitraj232)" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:rohitsp927\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<b>💻 Building. Learning. Improving. Repeating.\</b>
+\</p>
+
+\<p align="center">
+&#x20; ⭐ Feel free to explore my repositories and connect with me!
+\</p>
