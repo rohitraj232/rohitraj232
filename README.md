@@ -26,7 +26,7 @@
 
 ## 📊 GitHub Statistics
 
-<table width="100%">
+<table width="100%" style="width: 100%; max-width: 100%;">
   <tr>
     <td width="50%" align="center">
       <strong>Most Used Languages</strong><br/><br/>
@@ -38,7 +38,6 @@
     </td>
   </tr>
 </table>
-
 
 ## Let’s connect
 
