@@ -62,9 +62,9 @@
 </p>
 
 
-## 📊 GitHub Statistics
+<!-- ## 📊 GitHub Statistics
 
-<!-- <table width="100%" style="width: 100% !important; max-width: 100%; table-layout: fixed;">
+ <table width="100%" style="width: 100% !important; max-width: 100%; table-layout: fixed;">
   <tr valign="top">
     <td width="50%" align="center" valign="top">
       <strong>Most Used Languages</strong>
@@ -87,18 +87,22 @@
   </tr>
 </table> -->
 
-<table width="100%" style="width: 100% !important; max-width: 100%; table-layout: fixed;">
-  <tr valign="top">
-    <td width="100%" align="center" valign="top">
-      <strong>Most Used Languages</strong>
-      <br/><br/>
-      <img
-        src="https://github-stats-extended.vercel.app/api/top-langs?username=rohitraj232&layout=compact&langs_count=8&hide_border=true&bg_color=0b0b14&title_color=a78bfa&text_color=f5f3ff&icon_color=22d3ee&border_color=34344a"
-        width="100%"
-        alt="Most Used Languages"
-      />
-    </td>
-  </tr>
+## 📊 Most Used Languages
+
+<table width="100%" style="width:100%; max-width:100%; table-layout:fixed; border-collapse:collapse;">
+  <tbody>
+    <tr>
+      <td width="100%" align="center" valign="top" style="width:100%; padding:0; border:0;">
+        <strong>Most Used Languages</strong>
+        <br/><br/>
+        <img
+          src="https://github-stats-extended.vercel.app/api/top-langs?username=rohitraj232&layout=compact&langs_count=8&hide_border=true&bg_color=0b0b14&title_color=a78bfa&text_color=f5f3ff&icon_color=22d3ee&border_color=34344a"
+          width="100%"
+          alt="Most Used Languages"
+        />
+      </td>
+    </tr>
+  </tbody>
 </table>
 
 
