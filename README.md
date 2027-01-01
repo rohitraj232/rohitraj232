@@ -26,8 +26,8 @@
 
 ## 📊 GitHub Statistics
 
-<table width="100%" style="width: 100%; max-width: 100%;">
-  <tr>
+<table style="width: 100%; max-width: 100%;">
+  <tr style="vertical-align: top;">
     <td width="50%" align="center">
       <strong>Most Used Languages</strong><br/><br/>
       <img src="https://github-stats-extended.vercel.app/api/top-langs?username=rohitraj232&layout=compact&langs_count=8&hide_border=true&bg_color=0b0b14&title_color=a78bfa&text_color=f5f3ff&icon_color=22d3ee&border_color=34344a" width="100%" alt="Most Used Languages"/>
