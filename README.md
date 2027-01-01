@@ -8,8 +8,8 @@
   <img src="https://img.shields.io/github/stars/rohitraj232?affiliations=OWNER&style=flat&logo=github&label=Stars&color=22d3ee" alt="GitHub stars" />
 </div>
 
-## Hi there, I'm Rohit Raj 👋
-### Frontend Developer | React.js | Next.js | JavaScript | TypeScript
+<h2 align="left">Hi there, I'm Rohit Raj 👋</h2>
+<h3 align="left">Frontend Developer | React.js | Next.js | JavaScript | TypeScript</h3>  
 
 - 💼 Working on scalable multi-tenant SaaS admin platforms and high-performance web applications.
 - 🌱 Exploring advanced Next.js, frontend system design, and full-stack development.
