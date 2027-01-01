@@ -8,11 +8,8 @@
   </a>
 </div>
 
-<p align="left">
-  <span style="font-size: 28px; font-weight: bold;">Hi there, I'm Rohit Raj 👋</span>
-  <br/>
-  <strong>Frontend Developer | React.js | Next.js | JavaScript | TypeScript</strong>
-</p> 
+## Hi there, I'm Rohit Raj 👋  
+### Frontend Developer | React.js | Next.js | JavaScript | TypeScript
 
 - 💼 Working on scalable multi-tenant SaaS admin platforms and high-performance web applications.
 - 🌱 Exploring advanced Next.js, frontend system design, and full-stack development.
