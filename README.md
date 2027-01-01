@@ -62,7 +62,7 @@
 </p>
 
 
-<!-- ## 📊 GitHub Statistics
+## 📊 GitHub Statistics
 
  <table width="100%" style="width: 100% !important; max-width: 100%; table-layout: fixed;">
   <tr valign="top">
@@ -85,13 +85,7 @@
       />
     </td>
   </tr>
-</table> -->
-
-## 📊 Most Used Languages
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=rohitraj232&layout=compact&theme=tokyonight&title_color=9472ff&icon_color=9472ff&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
-</p>
+</table>
 
 
 ## Let’s connect
