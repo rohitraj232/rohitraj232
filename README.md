@@ -1,17 +1,15 @@
 ![github-header-image (3)](https://github.com/rohitraj232/rohitraj232/assets/57895889/b20d6358-14c9-4955-823f-7f3fd31fdd30)
 
-## Hi there, I'm Rohit Raj 👋
-
-<p align="start">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=900&height=44&lines=Frontend%20Developer%20%7C%20React.js%20%7C%20Next.js%20%7C%20JavaScript%20%7C%20TypeScript" alt="Typing headlines" />
-</p>
-
-
-<div align="center">
-<a href="https://github.com/rohitraj232?tab=followers"><img src="https://img.shields.io/github/followers/rohitraj232?style=flat&logo=github&label=Followers&color=a78bfa" alt="GitHub followers" /></a>
-<img src="https://komarev.com/ghpvc/?username=rohitraj232&style=flat&label=Profile%20views&color=a78bfa" alt="Profile views" />
-<img src="https://img.shields.io/github/stars/rohitraj232?affiliations=OWNER&style=flat&logo=github&label=Stars&color=22d3ee" alt="GitHub stars" />
+<div align="left">
+  <a href="https://github.com/rohitraj232?tab=followers">
+    <img src="https://img.shields.io/github/followers/rohitraj232?style=flat&logo=github&label=Followers&color=a78bfa" alt="GitHub followers" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=rohitraj232&style=flat&label=Profile%20views&color=a78bfa" alt="Profile views" />
+  <img src="https://img.shields.io/github/stars/rohitraj232?affiliations=OWNER&style=flat&logo=github&label=Stars&color=22d3ee" alt="GitHub stars" />
 </div>
+
+## Hi there, I'm Rohit Raj 👋
+### Frontend Developer | React.js | Next.js | JavaScript | TypeScript
 
 - 💼 Working on scalable multi-tenant SaaS admin platforms and high-performance web applications.
 - 🌱 Exploring advanced Next.js, frontend system design, and full-stack development.
@@ -63,9 +61,10 @@
   <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest" />
 </p>
 
+
 ## 📊 GitHub Statistics
 
-<table width="100%" style="width: 100%; max-width: 100%; table-layout: fixed;">
+<table width="100%" style="width: 100% !important; max-width: 100%; table-layout: fixed;">
   <tr valign="top">
     <td width="50%" align="center" valign="top">
       <strong>Most Used Languages</strong>
@@ -88,10 +87,17 @@
   </tr>
 </table>
 
+
 ## Let’s connect
 
 <div align="center">
-
-<a href="https://rohitrajweb.netlify.app/"><img src="https://img.shields.io/badge/Website-Visit-a78bfa?style=flat&logo=firefoxbrowser&logoColor=white" alt="Website Visit" /></a>
-
+  <a href="https://rohitrajweb.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-a78bfa?style=flat&logo=firefoxbrowser&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/rohitraj27/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:rohitsp927@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </div>
