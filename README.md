@@ -1,8 +1,8 @@
 ![github-header-image (3)](https://github.com/rohitraj232/rohitraj232/assets/57895889/b20d6358-14c9-4955-823f-7f3fd31fdd30)
 
-## Hi there, I'm Rohit Raj 👋  
+## Hi there, I'm Rohit Raj 👋
 
-<p align="left">
+<p align="start">
   <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=900&height=44&lines=Frontend%20Developer%20%7C%20React.js%20%7C%20Next.js%20%7C%20JavaScript%20%7C%20TypeScript" alt="Typing headlines" />
 </p>
 
@@ -22,19 +22,21 @@
 
 # 💻 Tech Stack:
 ![Dgraph](https://img.shields.io/badge/dgraph-%23E50695.svg?style=for-the-badge&logo=dgraph&logoColor=white) ![Elixir](https://img.shields.io/badge/elixir-%234B275F.svg?style=for-the-badge&logo=elixir&logoColor=white) ![Elm](https://img.shields.io/badge/Elm-60B5CC?style=for-the-badge&logo=elm&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Julia](https://img.shields.io/badge/-Julia-9558B2?style=for-the-badge&logo=julia&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-## Recent activity
+
+
+## Most used languages
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rohitraj232&bg_color=0b0b14&color=f5f3ff&line=a78bfa&point=22d3ee&area=true&area_color=a78bfa&hide_border=true&hide_title=true&radius=8&custom_title=Recent+activity" alt="rohitraj232 activity graph" width="100%" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=rohitraj232&layout=compact&langs_count=8&hide_border=true&bg_color=0b0b14&title_color=a78bfa&text_color=f5f3ff&icon_color=22d3ee&border_color=34344a" alt="rohitraj232 top languages" />
 
 </div>
 
-## GitHub metrics
+## Contribution streak
 
 <div align="center">
 
-<img src="https://metrics.lecoq.io/rohitraj232?template=classic&base=header%2C+activity%2C+community%2C+repositories%2C+metadata&plugin_achievements=1&plugin_habits=1&plugin_lines=1" alt="rohitraj232 metrics" />
+<img src="https://streak-stats.demolab.com?user=rohitraj232&hide_border=true&theme=github-dark-blue&locale=en&mode=daily&date_format=j+M%5B+Y%5D&border_radius=8&hide_total_contributions=false&exclude_days_labels=false&background=0b0b14&ring=a78bfa&fire=22d3ee&currStreakLabel=a78bfa&sideLabels=f5f3ff&currStreakNum=f5f3ff&sideNums=f5f3ff&dates=a1a1aa" alt="rohitraj232 contribution streak" />
 
 </div>
 
