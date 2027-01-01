@@ -64,7 +64,7 @@
 
 ## 📊 GitHub Statistics
 
-<table width="100%" style="width: 100% !important; max-width: 100%; table-layout: fixed;">
+<!-- <table width="100%" style="width: 100% !important; max-width: 100%; table-layout: fixed;">
   <tr valign="top">
     <td width="50%" align="center" valign="top">
       <strong>Most Used Languages</strong>
@@ -82,6 +82,20 @@
         src="https://streak-stats.demolab.com?user=rohitraj232&hide_border=true&theme=github-dark-blue&locale=en&mode=daily&date_format=j+M%5B+Y%5D&border_radius=8&background=0b0b14&ring=a78bfa&fire=22d3ee&currStreakLabel=a78bfa&sideLabels=f5f3ff&currStreakNum=f5f3ff&sideNums=f5f3ff&dates=a1a1aa"
         width="100%"
         alt="Contribution Streak"
+      />
+    </td>
+  </tr>
+</table> -->
+
+<table width="100%" style="width: 100% !important; max-width: 100%; table-layout: fixed;">
+  <tr valign="top">
+    <td width="100%" align="center" valign="top">
+      <strong>Most Used Languages</strong>
+      <br/><br/>
+      <img
+        src="https://github-stats-extended.vercel.app/api/top-langs?username=rohitraj232&layout=compact&langs_count=8&hide_border=true&bg_color=0b0b14&title_color=a78bfa&text_color=f5f3ff&icon_color=22d3ee&border_color=34344a"
+        width="100%"
+        alt="Most Used Languages"
       />
     </td>
   </tr>
